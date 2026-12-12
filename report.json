@@ -1,21 +1,22 @@
 {
-  "generated_at_utc": "2026-12-11T18:07:08Z",
+  "generated_at_utc": "2026-12-12T09:31:25Z",
   "source": "https://raw.githubusercontent.com/whoahaow/rjsxrd/main/githubmirror/bypass/bypass-all.txt",
-  "source_sha256": "7a66bb4c7d35af84edd17eb2023b5e5f041ef48ccd9ed520ee50c07370122008",
+  "source_sha256": "c4602ac6b6a2d2cfec093d78a1c9f7eb5e5e80bca7361218d8fbcc29fc76f29d",
   "counts": {
-    "source_nodes": 145,
-    "duplicate": 16,
-    "outside_quality_policy": 56,
+    "source_nodes": 289,
+    "duplicate": 54,
+    "unsupported_or_malformed": 2,
+    "outside_quality_policy": 73,
     "core_incompatible": 0,
-    "https_failed": 48,
-    "quic_failed_after_https": 5,
-    "vision_quic_intentionally_disabled": 8
+    "https_failed": 125,
+    "quic_failed_after_https": 2,
+    "vision_quic_intentionally_disabled": 11
   },
-  "selected": 20,
+  "selected": 33,
   "xray_validated": true,
   "selected_protocols": {
-    "hysteria": 3,
-    "vless": 17
+    "hysteria": 2,
+    "vless": 31
   },
   "pool_selection": "all admitted unique connections grouped by country; current HTTPS success rate first, upstream order for ties; countries follow their best node; auto takes one country leader with exit diversity",
   "catalog": {
@@ -24,14 +25,17 @@
     ],
     "country_source": "explicit OUT/EXIT code, unique flag, or repeated source country code; ambiguous/missing labels retained as unknown; not verified geolocation",
     "countries": [
-      "RU",
       "DE",
-      "IN",
-      "ME",
+      "FI",
+      "CZ",
+      "RU",
+      "EE",
+      "PL",
       "US",
-      "TJ",
-      "IT",
-      "NL"
+      "NL",
+      "NO",
+      "AT",
+      "CA"
     ],
     "unknown_country_nodes": 5,
     "technologies": [
@@ -42,37 +46,37 @@
       ],
       [
         "vless",
-        "xhttp",
-        "reality"
-      ],
-      [
-        "vless",
-        "xhttp",
-        "tls"
-      ],
-      [
-        "vless",
-        "tcp",
-        "tls"
-      ],
-      [
-        "vless",
         "tcp",
         "reality"
       ],
       [
         "vless",
-        "ws",
+        "xhttp",
         "tls"
       ],
       [
         "vless",
         "grpc",
+        "reality"
+      ],
+      [
+        "vless",
+        "xhttp",
+        "reality"
+      ],
+      [
+        "vless",
+        "grpc",
+        "tls"
+      ],
+      [
+        "vless",
+        "ws",
         "tls"
       ]
     ],
-    "unique_nodes": 20,
-    "auto_nodes": 9,
+    "unique_nodes": 33,
+    "auto_nodes": 12,
     "auto_max_nodes": 64,
     "max_nodes_per_profile": null,
     "max_config_utf16_bytes": 800000,
@@ -91,79 +95,36 @@
         "node_indices": [
           0,
           1,
+          2,
+          3,
           4,
-          5,
-          6,
-          8,
+          7,
           10,
+          14,
+          24,
+          25,
           11,
-          18
+          21
         ],
         "index": 0,
         "name": "⚡ Автовыбор",
-        "nodes": 9,
-        "config_utf8_bytes": 7134,
+        "nodes": 12,
+        "config_utf8_bytes": 10164,
         "source_positions": [
-          6,
-          7,
-          49,
-          61,
-          62,
-          73,
-          77,
-          87,
-          118
-        ],
-        "first_source_position": 6
-      },
-      {
-        "kind": "country",
-        "country": "RU",
-        "technology": null,
-        "technologies": [
-          [
-            "hysteria",
-            "hysteria",
-            "tls"
-          ],
-          [
-            "vless",
-            "xhttp",
-            "reality"
-          ],
-          [
-            "vless",
-            "grpc",
-            "tls"
-          ],
-          [
-            "vless",
-            "tcp",
-            "reality"
-          ]
-        ],
-        "part": 1,
-        "parts": 1,
-        "node_indices": [
-          0,
-          2,
-          12,
-          14,
-          19
-        ],
-        "country_leader_source_position": 6,
-        "index": 1,
-        "name": "🇷🇺 RU",
-        "nodes": 5,
-        "config_utf8_bytes": 4837,
-        "source_positions": [
-          6,
           22,
-          88,
-          101,
-          125
+          47,
+          81,
+          87,
+          100,
+          123,
+          138,
+          159,
+          187,
+          197,
+          139,
+          184
         ],
-        "first_source_position": 6
+        "first_source_position": 22
       },
       {
         "kind": "country",
@@ -179,24 +140,31 @@
             "vless",
             "xhttp",
             "tls"
+          ],
+          [
+            "vless",
+            "tcp",
+            "reality"
           ]
         ],
         "part": 1,
         "parts": 1,
         "node_indices": [
-          1,
-          3
+          0,
+          15,
+          20
         ],
-        "country_leader_source_position": 7,
-        "index": 2,
+        "country_leader_source_position": 22,
+        "index": 1,
         "name": "🇩🇪 DE",
-        "nodes": 2,
-        "config_utf8_bytes": 3284,
+        "nodes": 3,
+        "config_utf8_bytes": 3828,
         "source_positions": [
-          7,
-          43
+          22,
+          161,
+          178
         ],
-        "first_source_position": 7
+        "first_source_position": 22
       },
       {
         "kind": "country",
@@ -206,16 +174,117 @@
           [
             "vless",
             "tcp",
+            "reality"
+          ],
+          [
+            "vless",
+            "ws",
+            "tls"
+          ]
+        ],
+        "part": 1,
+        "parts": 1,
+        "node_indices": [
+          1,
+          6,
+          16,
+          31,
+          32
+        ],
+        "country_leader_source_position": 47,
+        "index": 2,
+        "name": "🌐 Страна не указана",
+        "nodes": 5,
+        "config_utf8_bytes": 4785,
+        "source_positions": [
+          47,
+          117,
+          164,
+          232,
+          237
+        ],
+        "first_source_position": 47
+      },
+      {
+        "kind": "country",
+        "country": "FI",
+        "technology": null,
+        "technologies": [
+          [
+            "vless",
+            "xhttp",
+            "tls"
+          ]
+        ],
+        "part": 1,
+        "parts": 1,
+        "node_indices": [
+          2
+        ],
+        "country_leader_source_position": 81,
+        "index": 3,
+        "name": "🇫🇮 FI",
+        "nodes": 1,
+        "config_utf8_bytes": 2773,
+        "source_positions": [
+          81
+        ],
+        "first_source_position": 81
+      },
+      {
+        "kind": "country",
+        "country": "CZ",
+        "technology": null,
+        "technologies": [
+          [
+            "vless",
+            "grpc",
+            "reality"
+          ]
+        ],
+        "part": 1,
+        "parts": 1,
+        "node_indices": [
+          3
+        ],
+        "country_leader_source_position": 87,
+        "index": 4,
+        "name": "🇨🇿 CZ",
+        "nodes": 1,
+        "config_utf8_bytes": 2672,
+        "source_positions": [
+          87
+        ],
+        "first_source_position": 87
+      },
+      {
+        "kind": "country",
+        "country": "RU",
+        "technology": null,
+        "technologies": [
+          [
+            "vless",
+            "xhttp",
+            "reality"
+          ],
+          [
+            "vless",
+            "grpc",
             "tls"
           ],
           [
             "vless",
-            "tcp",
-            "reality"
+            "ws",
+            "tls"
           ],
           [
             "hysteria",
             "hysteria",
+            "tls"
+          ],
+          [
+            "vless",
+            "xhttp",
             "tls"
           ]
         ],
@@ -223,54 +292,42 @@
         "parts": 1,
         "node_indices": [
           4,
-          7,
-          13,
-          15,
-          16
+          5,
+          8,
+          9,
+          12,
+          17,
+          18,
+          22,
+          26,
+          27,
+          28,
+          29
         ],
-        "country_leader_source_position": 49,
-        "index": 3,
-        "name": "🌐 Страна не указана",
-        "nodes": 5,
-        "config_utf8_bytes": 4781,
+        "country_leader_source_position": 100,
+        "index": 5,
+        "name": "🇷🇺 RU",
+        "nodes": 12,
+        "config_utf8_bytes": 9623,
         "source_positions": [
-          49,
-          64,
           100,
-          104,
-          106
+          105,
+          127,
+          131,
+          144,
+          165,
+          175,
+          185,
+          207,
+          209,
+          212,
+          226
         ],
-        "first_source_position": 49
+        "first_source_position": 100
       },
       {
         "kind": "country",
-        "country": "IN",
-        "technology": null,
-        "technologies": [
-          [
-            "vless",
-            "tcp",
-            "reality"
-          ]
-        ],
-        "part": 1,
-        "parts": 1,
-        "node_indices": [
-          5
-        ],
-        "country_leader_source_position": 61,
-        "index": 4,
-        "name": "🇮🇳 IN",
-        "nodes": 1,
-        "config_utf8_bytes": 2650,
-        "source_positions": [
-          61
-        ],
-        "first_source_position": 61
-      },
-      {
-        "kind": "country",
-        "country": "ME",
+        "country": "EE",
         "technology": null,
         "technologies": [
           [
@@ -282,17 +339,43 @@
         "part": 1,
         "parts": 1,
         "node_indices": [
-          6
+          7
         ],
-        "country_leader_source_position": 62,
-        "index": 5,
-        "name": "🇲🇪 ME",
+        "country_leader_source_position": 123,
+        "index": 6,
+        "name": "🇪🇪 EE",
         "nodes": 1,
-        "config_utf8_bytes": 2874,
+        "config_utf8_bytes": 2882,
         "source_positions": [
-          62
+          123
         ],
-        "first_source_position": 62
+        "first_source_position": 123
+      },
+      {
+        "kind": "country",
+        "country": "PL",
+        "technology": null,
+        "technologies": [
+          [
+            "vless",
+            "xhttp",
+            "tls"
+          ]
+        ],
+        "part": 1,
+        "parts": 1,
+        "node_indices": [
+          10
+        ],
+        "country_leader_source_position": 138,
+        "index": 7,
+        "name": "🇵🇱 PL",
+        "nodes": 1,
+        "config_utf8_bytes": 2817,
+        "source_positions": [
+          138
+        ],
+        "first_source_position": 138
       },
       {
         "kind": "country",
@@ -308,25 +391,51 @@
         "part": 1,
         "parts": 1,
         "node_indices": [
-          8,
-          9,
-          17
+          14,
+          19,
+          30
         ],
-        "country_leader_source_position": 73,
-        "index": 6,
+        "country_leader_source_position": 159,
+        "index": 8,
         "name": "🇺🇸 US",
         "nodes": 3,
-        "config_utf8_bytes": 3782,
+        "config_utf8_bytes": 3726,
         "source_positions": [
-          73,
-          76,
-          107
+          159,
+          177,
+          230
         ],
-        "first_source_position": 73
+        "first_source_position": 159
       },
       {
         "kind": "country",
-        "country": "TJ",
+        "country": "NL",
+        "technology": null,
+        "technologies": [
+          [
+            "vless",
+            "xhttp",
+            "tls"
+          ]
+        ],
+        "part": 1,
+        "parts": 1,
+        "node_indices": [
+          24
+        ],
+        "country_leader_source_position": 187,
+        "index": 9,
+        "name": "🇳🇱 NL",
+        "nodes": 1,
+        "config_utf8_bytes": 2846,
+        "source_positions": [
+          187
+        ],
+        "first_source_position": 187
+      },
+      {
+        "kind": "country",
+        "country": "NO",
         "technology": null,
         "technologies": [
           [
@@ -338,21 +447,54 @@
         "part": 1,
         "parts": 1,
         "node_indices": [
-          10
+          25
         ],
-        "country_leader_source_position": 77,
-        "index": 7,
-        "name": "🇹🇯 TJ",
+        "country_leader_source_position": 197,
+        "index": 10,
+        "name": "🇳🇴 NO",
         "nodes": 1,
-        "config_utf8_bytes": 2553,
+        "config_utf8_bytes": 2619,
         "source_positions": [
-          77
+          197
         ],
-        "first_source_position": 77
+        "first_source_position": 197
       },
       {
         "kind": "country",
-        "country": "IT",
+        "country": "AT",
+        "technology": null,
+        "technologies": [
+          [
+            "vless",
+            "xhttp",
+            "tls"
+          ],
+          [
+            "vless",
+            "tcp",
+            "reality"
+          ]
+        ],
+        "part": 1,
+        "parts": 1,
+        "node_indices": [
+          11,
+          13
+        ],
+        "country_leader_source_position": 139,
+        "index": 11,
+        "name": "🇦🇹 AT",
+        "nodes": 2,
+        "config_utf8_bytes": 3423,
+        "source_positions": [
+          139,
+          149
+        ],
+        "first_source_position": 139
+      },
+      {
+        "kind": "country",
+        "country": "CA",
         "technology": null,
         "technologies": [
           [
@@ -364,43 +506,19 @@
         "part": 1,
         "parts": 1,
         "node_indices": [
-          11
+          21,
+          23
         ],
-        "country_leader_source_position": 87,
-        "index": 8,
-        "name": "🇮🇹 IT",
-        "nodes": 1,
-        "config_utf8_bytes": 2641,
+        "country_leader_source_position": 184,
+        "index": 12,
+        "name": "🇨🇦 CA",
+        "nodes": 2,
+        "config_utf8_bytes": 3197,
         "source_positions": [
-          87
+          184,
+          186
         ],
-        "first_source_position": 87
-      },
-      {
-        "kind": "country",
-        "country": "NL",
-        "technology": null,
-        "technologies": [
-          [
-            "vless",
-            "tcp",
-            "tls"
-          ]
-        ],
-        "part": 1,
-        "parts": 1,
-        "node_indices": [
-          18
-        ],
-        "country_leader_source_position": 118,
-        "index": 9,
-        "name": "🇳🇱 NL",
-        "nodes": 1,
-        "config_utf8_bytes": 2580,
-        "source_positions": [
-          118
-        ],
-        "first_source_position": 118
+        "first_source_position": 184
       }
     ]
   },
@@ -472,9 +590,9 @@
         "unresolved": []
       }
     ],
-    "candidates_checked": 73,
-    "passed_policy": 20,
-    "passed_both": 12,
+    "candidates_checked": 160,
+    "passed_policy": 33,
+    "passed_both": 22,
     "history_used": false,
     "latency_ranking": false,
     "selected": [
@@ -486,40 +604,40 @@
           "trials": 6,
           "successes": 6,
           "success_rate": 1.0,
-          "median_ms": 437.49,
-          "jitter_ms": 0.98,
+          "median_ms": 318.34,
+          "jitter_ms": 10.13,
           "certificate_error": false,
           "errors": {},
           "samples": [
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 761.31
+              "ms": 530.73
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 420.8
+              "ms": 331.66
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 461.28
+              "ms": 274.14
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 418.84
+              "ms": 327.4
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 454.19
+              "ms": 290.14
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 420.63
+              "ms": 309.28
             }
           ]
         },
@@ -538,48 +656,47 @@
           "trials": 6,
           "successes": 6,
           "success_rate": 1.0,
-          "median_ms": 355.84,
-          "jitter_ms": 25.08,
+          "median_ms": 810.24,
+          "jitter_ms": 10.85,
           "certificate_error": false,
           "errors": {},
           "samples": [
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 1139.86
+              "ms": 809.73
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 348.01
+              "ms": 810.75
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 297.07
+              "ms": 802.4
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 363.67
+              "ms": 836.77
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 332.3
+              "ms": 788.03
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 398.18
+              "ms": 889.84
             }
           ]
         },
         "quic": {
-          "ok": true,
-          "target": "https://www.google.com/generate_204",
-          "attempts": 1,
-          "errors": {}
+          "ok": false,
+          "required": false,
+          "skipped": "ordinary_vision_intentionally_blocks_udp443"
         }
       },
       {
@@ -590,40 +707,40 @@
           "trials": 6,
           "successes": 6,
           "success_rate": 1.0,
-          "median_ms": 793.47,
-          "jitter_ms": 46.21,
+          "median_ms": 365.57,
+          "jitter_ms": 4.73,
           "certificate_error": false,
           "errors": {},
           "samples": [
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 1120.65
+              "ms": 637.87
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 990.21
+              "ms": 356.13
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 688.12
+              "ms": 342.88
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 898.83
+              "ms": 365.58
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 687.08
+              "ms": 532.92
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 678.77
+              "ms": 365.55
             }
           ]
         },
@@ -642,40 +759,40 @@
           "trials": 6,
           "successes": 6,
           "success_rate": 1.0,
-          "median_ms": 678.75,
-          "jitter_ms": 80.73,
+          "median_ms": 330.29,
+          "jitter_ms": 0.82,
           "certificate_error": false,
           "errors": {},
           "samples": [
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 1427.63
+              "ms": 751.42
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 750.04
+              "ms": 330.31
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 738.62
+              "ms": 279.48
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 588.58
+              "ms": 374.22
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 562.63
+              "ms": 281.09
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 618.89
+              "ms": 330.28
             }
           ]
         },
@@ -694,47 +811,48 @@
           "trials": 6,
           "successes": 6,
           "success_rate": 1.0,
-          "median_ms": 577.25,
-          "jitter_ms": 12.37,
+          "median_ms": 1112.56,
+          "jitter_ms": 95.87,
           "certificate_error": false,
           "errors": {},
           "samples": [
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 1035.89
+              "ms": 3718.14
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 613.97
+              "ms": 1200.26
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 554.48
+              "ms": 581.73
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 582.72
+              "ms": 1525.18
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 568.27
+              "ms": 598.08
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 571.77
+              "ms": 1024.87
             }
           ]
         },
         "quic": {
-          "ok": false,
-          "required": false,
-          "skipped": "ordinary_vision_intentionally_blocks_udp443"
+          "ok": true,
+          "target": "https://www.google.com/generate_204",
+          "attempts": 1,
+          "errors": {}
         }
       },
       {
@@ -745,40 +863,40 @@
           "trials": 6,
           "successes": 6,
           "success_rate": 1.0,
-          "median_ms": 949.45,
-          "jitter_ms": 75.49,
+          "median_ms": 441.02,
+          "jitter_ms": 6.02,
           "certificate_error": false,
           "errors": {},
           "samples": [
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 826.65
+              "ms": 2938.68
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 999.32
+              "ms": 438.01
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 990.06
+              "ms": 420.14
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 1115.87
+              "ms": 444.03
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 887.15
+              "ms": 426.16
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 908.83
+              "ms": 534.42
             }
           ]
         },
@@ -797,40 +915,40 @@
           "trials": 6,
           "successes": 6,
           "success_rate": 1.0,
-          "median_ms": 355.53,
-          "jitter_ms": 9.13,
+          "median_ms": 818.86,
+          "jitter_ms": 72.89,
           "certificate_error": false,
           "errors": {},
           "samples": [
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 1090.44
+              "ms": 879.56
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 373.01
+              "ms": 685.01
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 305.38
+              "ms": 1951.92
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 377.38
+              "ms": 612.38
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 319.27
+              "ms": 1311.21
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 338.05
+              "ms": 758.17
             }
           ]
         },
@@ -849,47 +967,48 @@
           "trials": 6,
           "successes": 6,
           "success_rate": 1.0,
-          "median_ms": 320.43,
-          "jitter_ms": 16.74,
+          "median_ms": 251.86,
+          "jitter_ms": 4.09,
           "certificate_error": false,
           "errors": {},
           "samples": [
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 311.45
+              "ms": 431.49
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 307.62
+              "ms": 271.33
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 295.92
+              "ms": 222.24
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 389.62
+              "ms": 254.75
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 329.41
+              "ms": 224.64
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 341.93
+              "ms": 248.97
             }
           ]
         },
         "quic": {
-          "ok": false,
-          "required": false,
-          "skipped": "ordinary_vision_intentionally_blocks_udp443"
+          "ok": true,
+          "target": "https://www.google.com/generate_204",
+          "attempts": 1,
+          "errors": {}
         }
       },
       {
@@ -900,40 +1019,40 @@
           "trials": 6,
           "successes": 6,
           "success_rate": 1.0,
-          "median_ms": 1332.26,
-          "jitter_ms": 66.85,
+          "median_ms": 1137.52,
+          "jitter_ms": 14.87,
           "certificate_error": false,
           "errors": {},
           "samples": [
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 1383.56
+              "ms": 1259.87
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 1280.95
+              "ms": 1127.6
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 1119.53
+              "ms": 1117.73
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 1385.56
+              "ms": 1147.45
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 1090.44
+              "ms": 1224.57
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 3817.99
+              "ms": 1117.7
             }
           ]
         },
@@ -952,47 +1071,48 @@
           "trials": 6,
           "successes": 6,
           "success_rate": 1.0,
-          "median_ms": 190.35,
-          "jitter_ms": 11.14,
+          "median_ms": 620.47,
+          "jitter_ms": 13.71,
           "certificate_error": false,
           "errors": {},
           "samples": [
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 138.86
+              "ms": 1433.64
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 468.05
+              "ms": 604.72
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 131.28
+              "ms": 628.79
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 217.28
+              "ms": 593.93
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 178.13
+              "ms": 612.15
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 202.58
+              "ms": 793.33
             }
           ]
         },
         "quic": {
-          "ok": false,
-          "required": false,
-          "skipped": "ordinary_vision_intentionally_blocks_udp443"
+          "ok": true,
+          "target": "https://www.google.com/generate_204",
+          "attempts": 1,
+          "errors": {}
         }
       },
       {
@@ -1003,40 +1123,40 @@
           "trials": 6,
           "successes": 6,
           "success_rate": 1.0,
-          "median_ms": 911.18,
-          "jitter_ms": 4.41,
+          "median_ms": 357.28,
+          "jitter_ms": 26.37,
           "certificate_error": false,
           "errors": {},
           "samples": [
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 903.85
+              "ms": 676.56
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 1043.9
+              "ms": 368.68
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 863.44
+              "ms": 320.29
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 925.14
+              "ms": 395.84
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 901.67
+              "ms": 345.87
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 918.5
+              "ms": 330.16
             }
           ]
         },
@@ -1053,49 +1173,52 @@
           "ok": true,
           "attempts": 6,
           "trials": 6,
-          "successes": 6,
-          "success_rate": 1.0,
-          "median_ms": 643.12,
-          "jitter_ms": 15.67,
+          "successes": 5,
+          "success_rate": 0.8333333333333334,
+          "median_ms": 344.72,
+          "jitter_ms": 6.87,
           "certificate_error": false,
-          "errors": {},
+          "errors": {
+            "TimeoutError": 1
+          },
           "samples": [
             {
               "target": "https://www.google.com/generate_204",
-              "ok": true,
-              "ms": 2083.73
+              "ok": false,
+              "error": "TimeoutError"
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 634.1
+              "ms": 337.85
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 627.04
+              "ms": 1119.58
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 627.84
+              "ms": 344.72
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 652.14
+              "ms": 319.32
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 950.43
+              "ms": 348.22
             }
           ]
         },
         "quic": {
-          "ok": false,
-          "required": false,
-          "skipped": "ordinary_vision_intentionally_blocks_udp443"
+          "ok": true,
+          "target": "https://www.google.com/generate_204",
+          "attempts": 1,
+          "errors": {}
         }
       },
       {
@@ -1106,40 +1229,40 @@
           "trials": 6,
           "successes": 6,
           "success_rate": 1.0,
-          "median_ms": 806.13,
-          "jitter_ms": 50.89,
+          "median_ms": 858.19,
+          "jitter_ms": 160.08,
           "certificate_error": false,
           "errors": {},
           "samples": [
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 1341.03
+              "ms": 1305.7
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 728.24
+              "ms": 1002.99
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 884.03
+              "ms": 1763.64
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 665.22
+              "ms": 713.39
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 922.81
+              "ms": 670.84
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 598.33
+              "ms": 682.84
             }
           ]
         },
@@ -1156,42 +1279,44 @@
           "ok": true,
           "attempts": 6,
           "trials": 6,
-          "successes": 6,
-          "success_rate": 1.0,
-          "median_ms": 233.67,
-          "jitter_ms": 12.1,
+          "successes": 5,
+          "success_rate": 0.8333333333333334,
+          "median_ms": 1302.26,
+          "jitter_ms": 444.81,
           "certificate_error": false,
-          "errors": {},
+          "errors": {
+            "TimeoutError": 1
+          },
           "samples": [
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 276.64
+              "ms": 3840.98
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 309.48
+              "ms": 805.84
+            },
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": false,
+              "error": "TimeoutError"
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 1250.65
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 218.56
+              "ms": 1901.37
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 222.45
-            },
-            {
-              "target": "https://www.google.com/generate_204",
-              "ok": true,
-              "ms": 220.32
-            },
-            {
-              "target": "https://speed.cloudflare.com/__down?bytes=0",
-              "ok": true,
-              "ms": 244.89
+              "ms": 1302.26
             }
           ]
         },
@@ -1209,48 +1334,47 @@
           "trials": 6,
           "successes": 6,
           "success_rate": 1.0,
-          "median_ms": 1457.68,
-          "jitter_ms": 355.24,
+          "median_ms": 218.03,
+          "jitter_ms": 9.35,
           "certificate_error": false,
           "errors": {},
           "samples": [
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 3886.33
+              "ms": 192.02
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 794.25
+              "ms": 255.29
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 1407.76
+              "ms": 170.0
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 2182.49
+              "ms": 1540.6
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 1372.18
+              "ms": 184.57
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 1507.6
+              "ms": 244.04
             }
           ]
         },
         "quic": {
-          "ok": true,
-          "target": "https://www.google.com/generate_204",
-          "attempts": 1,
-          "errors": {}
+          "ok": false,
+          "required": false,
+          "skipped": "ordinary_vision_intentionally_blocks_udp443"
         }
       },
       {
@@ -1261,47 +1385,48 @@
           "trials": 6,
           "successes": 6,
           "success_rate": 1.0,
-          "median_ms": 962.86,
-          "jitter_ms": 2.13,
+          "median_ms": 630.34,
+          "jitter_ms": 11.65,
           "certificate_error": false,
           "errors": {},
           "samples": [
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 1807.95
+              "ms": 1113.58
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 1003.38
+              "ms": 644.26
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 962.42
+              "ms": 609.76
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 917.02
+              "ms": 608.64
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 963.3
+              "ms": 624.74
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 913.65
+              "ms": 635.93
             }
           ]
         },
         "quic": {
-          "ok": false,
-          "required": false,
-          "skipped": "ordinary_vision_intentionally_blocks_udp443"
+          "ok": true,
+          "target": "https://www.google.com/generate_204",
+          "attempts": 1,
+          "errors": {}
         }
       },
       {
@@ -1312,48 +1437,47 @@
           "trials": 6,
           "successes": 6,
           "success_rate": 1.0,
-          "median_ms": 400.86,
-          "jitter_ms": 68.33,
+          "median_ms": 205.34,
+          "jitter_ms": 8.26,
           "certificate_error": false,
           "errors": {},
           "samples": [
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 787.39
+              "ms": 198.66
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 460.58
+              "ms": 216.6
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 313.92
+              "ms": 205.11
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 588.2
+              "ms": 205.57
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 296.69
+              "ms": 188.59
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 341.14
+              "ms": 359.9
             }
           ]
         },
         "quic": {
-          "ok": true,
-          "target": "https://www.google.com/generate_204",
-          "attempts": 1,
-          "errors": {}
+          "ok": false,
+          "required": false,
+          "skipped": "ordinary_vision_intentionally_blocks_udp443"
         }
       },
       {
@@ -1362,51 +1486,50 @@
           "ok": true,
           "attempts": 6,
           "trials": 6,
-          "successes": 5,
-          "success_rate": 0.8333333333333334,
-          "median_ms": 565.44,
-          "jitter_ms": 12.32,
+          "successes": 6,
+          "success_rate": 1.0,
+          "median_ms": 639.7,
+          "jitter_ms": 56.09,
           "certificate_error": false,
-          "errors": {
-            "TimeoutError": 1
-          },
+          "errors": {},
           "samples": [
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 586.26
+              "ms": 995.96
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
-              "ok": false,
-              "error": "TimeoutError"
+              "ok": true,
+              "ms": 516.89
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 555.88
+              "ms": 781.34
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 565.44
+              "ms": 587.71
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 554.4
+              "ms": 691.68
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 590.08
+              "ms": 475.54
             }
           ]
         },
         "quic": {
-          "ok": false,
-          "required": false,
-          "skipped": "ordinary_vision_intentionally_blocks_udp443"
+          "ok": true,
+          "target": "https://www.google.com/generate_204",
+          "attempts": 1,
+          "errors": {}
         }
       },
       {
@@ -1417,47 +1540,48 @@
           "trials": 6,
           "successes": 6,
           "success_rate": 1.0,
-          "median_ms": 777.97,
-          "jitter_ms": 17.06,
+          "median_ms": 700.57,
+          "jitter_ms": 27.53,
           "certificate_error": false,
           "errors": {},
           "samples": [
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 724.85
+              "ms": 1452.69
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 823.78
+              "ms": 573.12
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 769.99
+              "ms": 486.96
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 785.95
+              "ms": 828.01
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 752.03
+              "ms": 541.01
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 839.94
+              "ms": 829.02
             }
           ]
         },
         "quic": {
-          "ok": false,
-          "required": false,
-          "skipped": "ordinary_vision_intentionally_blocks_udp443"
+          "ok": true,
+          "target": "https://www.google.com/generate_204",
+          "attempts": 1,
+          "errors": {}
         }
       },
       {
@@ -1468,40 +1592,195 @@
           "trials": 6,
           "successes": 6,
           "success_rate": 1.0,
-          "median_ms": 853.9,
-          "jitter_ms": 8.77,
+          "median_ms": 129.41,
+          "jitter_ms": 5.77,
           "certificate_error": false,
           "errors": {},
           "samples": [
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 829.63
+              "ms": 121.9
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 879.24
+              "ms": 219.63
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 1911.54
+              "ms": 110.35
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 857.67
+              "ms": 136.93
             },
             {
               "target": "https://www.google.com/generate_204",
               "ok": true,
-              "ms": 839.63
+              "ms": 121.67
             },
             {
               "target": "https://speed.cloudflare.com/__down?bytes=0",
               "ok": true,
-              "ms": 850.13
+              "ms": 2082.29
+            }
+          ]
+        },
+        "quic": {
+          "ok": false,
+          "required": false,
+          "skipped": "ordinary_vision_intentionally_blocks_udp443"
+        }
+      },
+      {
+        "node_index": 20,
+        "https": {
+          "ok": true,
+          "attempts": 6,
+          "trials": 6,
+          "successes": 6,
+          "success_rate": 1.0,
+          "median_ms": 616.83,
+          "jitter_ms": 38.02,
+          "certificate_error": false,
+          "errors": {},
+          "samples": [
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": true,
+              "ms": 531.73
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 701.93
+            },
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": true,
+              "ms": 709.13
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 493.47
+            },
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": true,
+              "ms": 475.5
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 721.74
+            }
+          ]
+        },
+        "quic": {
+          "ok": false,
+          "required": false,
+          "skipped": "ordinary_vision_intentionally_blocks_udp443"
+        }
+      },
+      {
+        "node_index": 21,
+        "https": {
+          "ok": true,
+          "attempts": 6,
+          "trials": 6,
+          "successes": 5,
+          "success_rate": 0.8333333333333334,
+          "median_ms": 289.92,
+          "jitter_ms": 62.54,
+          "certificate_error": false,
+          "errors": {
+            "TimeoutError": 1
+          },
+          "samples": [
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": false,
+              "error": "TimeoutError"
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 314.82
+            },
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": true,
+              "ms": 289.92
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 250.37
+            },
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": true,
+              "ms": 415.01
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 242.85
+            }
+          ]
+        },
+        "quic": {
+          "ok": false,
+          "required": false,
+          "skipped": "ordinary_vision_intentionally_blocks_udp443"
+        }
+      },
+      {
+        "node_index": 22,
+        "https": {
+          "ok": true,
+          "attempts": 6,
+          "trials": 6,
+          "successes": 6,
+          "success_rate": 1.0,
+          "median_ms": 1085.7,
+          "jitter_ms": 9.27,
+          "certificate_error": false,
+          "errors": {},
+          "samples": [
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": true,
+              "ms": 1231.07
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 1166.71
+            },
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": true,
+              "ms": 1019.66
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 1151.74
+            },
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": true,
+              "ms": 1016.09
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 1006.7
             }
           ]
         },
@@ -1510,6 +1789,524 @@
           "target": "https://www.google.com/generate_204",
           "attempts": 1,
           "errors": {}
+        }
+      },
+      {
+        "node_index": 23,
+        "https": {
+          "ok": true,
+          "attempts": 6,
+          "trials": 6,
+          "successes": 5,
+          "success_rate": 0.8333333333333334,
+          "median_ms": 277.16,
+          "jitter_ms": 0.45,
+          "certificate_error": false,
+          "errors": {
+            "TimeoutError": 1
+          },
+          "samples": [
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": false,
+              "error": "TimeoutError"
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 322.9
+            },
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": true,
+              "ms": 215.44
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 434.82
+            },
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": true,
+              "ms": 214.54
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 277.16
+            }
+          ]
+        },
+        "quic": {
+          "ok": false,
+          "required": false,
+          "skipped": "ordinary_vision_intentionally_blocks_udp443"
+        }
+      },
+      {
+        "node_index": 24,
+        "https": {
+          "ok": true,
+          "attempts": 6,
+          "trials": 6,
+          "successes": 6,
+          "success_rate": 1.0,
+          "median_ms": 354.08,
+          "jitter_ms": 12.6,
+          "certificate_error": false,
+          "errors": {},
+          "samples": [
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": true,
+              "ms": 2752.72
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 348.98
+            },
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": true,
+              "ms": 328.97
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 359.18
+            },
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": true,
+              "ms": 343.98
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 428.55
+            }
+          ]
+        },
+        "quic": {
+          "ok": true,
+          "target": "https://www.google.com/generate_204",
+          "attempts": 1,
+          "errors": {}
+        }
+      },
+      {
+        "node_index": 25,
+        "https": {
+          "ok": true,
+          "attempts": 6,
+          "trials": 6,
+          "successes": 6,
+          "success_rate": 1.0,
+          "median_ms": 652.92,
+          "jitter_ms": 6.04,
+          "certificate_error": false,
+          "errors": {},
+          "samples": [
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": true,
+              "ms": 644.61
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 658.06
+            },
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": true,
+              "ms": 646.43
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 647.79
+            },
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": true,
+              "ms": 726.69
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 762.09
+            }
+          ]
+        },
+        "quic": {
+          "ok": true,
+          "target": "https://www.google.com/generate_204",
+          "attempts": 1,
+          "errors": {}
+        }
+      },
+      {
+        "node_index": 26,
+        "https": {
+          "ok": true,
+          "attempts": 6,
+          "trials": 6,
+          "successes": 6,
+          "success_rate": 1.0,
+          "median_ms": 867.28,
+          "jitter_ms": 17.87,
+          "certificate_error": false,
+          "errors": {},
+          "samples": [
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": true,
+              "ms": 1511.63
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 891.66
+            },
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": true,
+              "ms": 829.28
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 848.44
+            },
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": true,
+              "ms": 799.08
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 886.12
+            }
+          ]
+        },
+        "quic": {
+          "ok": true,
+          "target": "https://www.google.com/generate_204",
+          "attempts": 1,
+          "errors": {}
+        }
+      },
+      {
+        "node_index": 27,
+        "https": {
+          "ok": true,
+          "attempts": 6,
+          "trials": 6,
+          "successes": 6,
+          "success_rate": 1.0,
+          "median_ms": 1071.47,
+          "jitter_ms": 54.83,
+          "certificate_error": false,
+          "errors": {},
+          "samples": [
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": true,
+              "ms": 986.45
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 1099.44
+            },
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": true,
+              "ms": 1040.16
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 1749.09
+            },
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": true,
+              "ms": 1127.7
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 1043.49
+            }
+          ]
+        },
+        "quic": {
+          "ok": true,
+          "target": "https://www.google.com/generate_204",
+          "attempts": 1,
+          "errors": {}
+        }
+      },
+      {
+        "node_index": 28,
+        "https": {
+          "ok": true,
+          "attempts": 6,
+          "trials": 6,
+          "successes": 6,
+          "success_rate": 1.0,
+          "median_ms": 808.75,
+          "jitter_ms": 15.93,
+          "certificate_error": false,
+          "errors": {},
+          "samples": [
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": true,
+              "ms": 1672.84
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 818.02
+            },
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": true,
+              "ms": 773.26
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 799.47
+            },
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": true,
+              "ms": 786.58
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 1215.49
+            }
+          ]
+        },
+        "quic": {
+          "ok": true,
+          "target": "https://www.google.com/generate_204",
+          "attempts": 1,
+          "errors": {}
+        }
+      },
+      {
+        "node_index": 29,
+        "https": {
+          "ok": true,
+          "attempts": 6,
+          "trials": 6,
+          "successes": 6,
+          "success_rate": 1.0,
+          "median_ms": 781.85,
+          "jitter_ms": 147.31,
+          "certificate_error": false,
+          "errors": {},
+          "samples": [
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": true,
+              "ms": 1738.87
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 660.48
+            },
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": true,
+              "ms": 903.23
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 610.64
+            },
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": true,
+              "ms": 658.45
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 993.32
+            }
+          ]
+        },
+        "quic": {
+          "ok": true,
+          "target": "https://www.google.com/generate_204",
+          "attempts": 1,
+          "errors": {}
+        }
+      },
+      {
+        "node_index": 30,
+        "https": {
+          "ok": true,
+          "attempts": 6,
+          "trials": 6,
+          "successes": 6,
+          "success_rate": 1.0,
+          "median_ms": 786.35,
+          "jitter_ms": 10.86,
+          "certificate_error": false,
+          "errors": {},
+          "samples": [
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": true,
+              "ms": 853.94
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 872.59
+            },
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": true,
+              "ms": 776.07
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 774.92
+            },
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": true,
+              "ms": 790.74
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 781.96
+            }
+          ]
+        },
+        "quic": {
+          "ok": false,
+          "required": false,
+          "skipped": "ordinary_vision_intentionally_blocks_udp443"
+        }
+      },
+      {
+        "node_index": 31,
+        "https": {
+          "ok": true,
+          "attempts": 6,
+          "trials": 6,
+          "successes": 6,
+          "success_rate": 1.0,
+          "median_ms": 541.35,
+          "jitter_ms": 14.15,
+          "certificate_error": false,
+          "errors": {},
+          "samples": [
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": true,
+              "ms": 507.69
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 685.99
+            },
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": true,
+              "ms": 488.87
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 855.68
+            },
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": true,
+              "ms": 517.18
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 565.52
+            }
+          ]
+        },
+        "quic": {
+          "ok": false,
+          "required": false,
+          "skipped": "ordinary_vision_intentionally_blocks_udp443"
+        }
+      },
+      {
+        "node_index": 32,
+        "https": {
+          "ok": true,
+          "attempts": 6,
+          "trials": 6,
+          "successes": 6,
+          "success_rate": 1.0,
+          "median_ms": 530.75,
+          "jitter_ms": 16.84,
+          "certificate_error": false,
+          "errors": {},
+          "samples": [
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": true,
+              "ms": 512.25
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 645.5
+            },
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": true,
+              "ms": 545.92
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 644.29
+            },
+            {
+              "target": "https://www.google.com/generate_204",
+              "ok": true,
+              "ms": 479.78
+            },
+            {
+              "target": "https://speed.cloudflare.com/__down?bytes=0",
+              "ok": true,
+              "ms": 515.57
+            }
+          ]
+        },
+        "quic": {
+          "ok": false,
+          "required": false,
+          "skipped": "ordinary_vision_intentionally_blocks_udp443"
         }
       }
     ]
@@ -1577,11 +2374,11 @@
       },
       {
         "node_index": 5,
-        "priority": 1,
+        "priority": 0,
         "explicit_label": false,
         "cidr_label": false,
         "entry_ip_match": false,
-        "sni_match": true,
+        "sni_match": false,
         "reference_available": true,
         "restricted_network_verified": false
       },
@@ -1617,11 +2414,11 @@
       },
       {
         "node_index": 9,
-        "priority": 1,
+        "priority": 0,
         "explicit_label": false,
         "cidr_label": false,
         "entry_ip_match": false,
-        "sni_match": true,
+        "sni_match": false,
         "reference_available": true,
         "restricted_network_verified": false
       },
@@ -1637,11 +2434,11 @@
       },
       {
         "node_index": 11,
-        "priority": 1,
+        "priority": 0,
         "explicit_label": false,
         "cidr_label": false,
         "entry_ip_match": false,
-        "sni_match": true,
+        "sni_match": false,
         "reference_available": true,
         "restricted_network_verified": false
       },
@@ -1667,11 +2464,11 @@
       },
       {
         "node_index": 14,
-        "priority": 0,
+        "priority": 1,
         "explicit_label": false,
         "cidr_label": false,
         "entry_ip_match": false,
-        "sni_match": false,
+        "sni_match": true,
         "reference_available": true,
         "restricted_network_verified": false
       },
@@ -1687,21 +2484,21 @@
       },
       {
         "node_index": 16,
-        "priority": 0,
-        "explicit_label": false,
-        "cidr_label": false,
-        "entry_ip_match": false,
-        "sni_match": false,
-        "reference_available": true,
-        "restricted_network_verified": false
-      },
-      {
-        "node_index": 17,
         "priority": 1,
         "explicit_label": false,
         "cidr_label": false,
         "entry_ip_match": false,
         "sni_match": true,
+        "reference_available": true,
+        "restricted_network_verified": false
+      },
+      {
+        "node_index": 17,
+        "priority": 0,
+        "explicit_label": false,
+        "cidr_label": false,
+        "entry_ip_match": false,
+        "sni_match": false,
         "reference_available": true,
         "restricted_network_verified": false
       },
@@ -1717,6 +2514,16 @@
       },
       {
         "node_index": 19,
+        "priority": 1,
+        "explicit_label": false,
+        "cidr_label": false,
+        "entry_ip_match": false,
+        "sni_match": true,
+        "reference_available": true,
+        "restricted_network_verified": false
+      },
+      {
+        "node_index": 20,
         "priority": 0,
         "explicit_label": false,
         "cidr_label": false,
@@ -1724,67 +2531,172 @@
         "sni_match": false,
         "reference_available": true,
         "restricted_network_verified": false
+      },
+      {
+        "node_index": 21,
+        "priority": 0,
+        "explicit_label": false,
+        "cidr_label": false,
+        "entry_ip_match": false,
+        "sni_match": false,
+        "reference_available": true,
+        "restricted_network_verified": false
+      },
+      {
+        "node_index": 22,
+        "priority": 0,
+        "explicit_label": false,
+        "cidr_label": false,
+        "entry_ip_match": false,
+        "sni_match": false,
+        "reference_available": true,
+        "restricted_network_verified": false
+      },
+      {
+        "node_index": 23,
+        "priority": 0,
+        "explicit_label": false,
+        "cidr_label": false,
+        "entry_ip_match": false,
+        "sni_match": false,
+        "reference_available": true,
+        "restricted_network_verified": false
+      },
+      {
+        "node_index": 24,
+        "priority": 0,
+        "explicit_label": false,
+        "cidr_label": false,
+        "entry_ip_match": false,
+        "sni_match": false,
+        "reference_available": true,
+        "restricted_network_verified": false
+      },
+      {
+        "node_index": 25,
+        "priority": 0,
+        "explicit_label": false,
+        "cidr_label": false,
+        "entry_ip_match": false,
+        "sni_match": false,
+        "reference_available": true,
+        "restricted_network_verified": false
+      },
+      {
+        "node_index": 26,
+        "priority": 0,
+        "explicit_label": false,
+        "cidr_label": false,
+        "entry_ip_match": false,
+        "sni_match": false,
+        "reference_available": true,
+        "restricted_network_verified": false
+      },
+      {
+        "node_index": 27,
+        "priority": 0,
+        "explicit_label": false,
+        "cidr_label": false,
+        "entry_ip_match": false,
+        "sni_match": false,
+        "reference_available": true,
+        "restricted_network_verified": false
+      },
+      {
+        "node_index": 28,
+        "priority": 0,
+        "explicit_label": false,
+        "cidr_label": false,
+        "entry_ip_match": false,
+        "sni_match": false,
+        "reference_available": true,
+        "restricted_network_verified": false
+      },
+      {
+        "node_index": 29,
+        "priority": 0,
+        "explicit_label": false,
+        "cidr_label": false,
+        "entry_ip_match": false,
+        "sni_match": false,
+        "reference_available": true,
+        "restricted_network_verified": false
+      },
+      {
+        "node_index": 30,
+        "priority": 0,
+        "explicit_label": false,
+        "cidr_label": false,
+        "entry_ip_match": false,
+        "sni_match": false,
+        "reference_available": true,
+        "restricted_network_verified": false
+      },
+      {
+        "node_index": 31,
+        "priority": 0,
+        "explicit_label": false,
+        "cidr_label": false,
+        "entry_ip_match": false,
+        "sni_match": false,
+        "reference_available": true,
+        "restricted_network_verified": false
+      },
+      {
+        "node_index": 32,
+        "priority": 1,
+        "explicit_label": false,
+        "cidr_label": false,
+        "entry_ip_match": false,
+        "sni_match": true,
+        "reference_available": true,
+        "restricted_network_verified": false
       }
     ]
   },
   "build": {
-    "build_id": "cef12f0c-7062-410a-a9fc-24e85e4984ab",
-    "revision": "82f77046a0cfc972c4c332ba2808a2f40e9d712f",
+    "build_id": "2aa06c5a-c810-4a4b-86e7-e9124b382ef9",
+    "revision": "20bb6434fccc3a3bff63bf4eff1aadbee2c4f71c",
     "shards": 1,
     "complete": true,
     "runtime": {
       "xray": "e87bce586acdb9136aa5b1f1d9c8db9f1ea1d145b6d86368c7f6f662f9f6a66d",
-      "geoip.dat": "ac3e7bb90566c300e97c7f24028636391726958ee0d566410d7db27310517f68",
-      "geosite.dat": "47af8437698219b249a615e2397a812b7845200a163a24ed866abd6fc264b155"
+      "geoip.dat": "51f2d65dc6427334235b09e1477963c087241d25f0c16bbf9da744d1f4b51013",
+      "geosite.dat": "593c8b7bc379ca8eebf068fb5b2abebe18a5e5e5283ab118e1a077e77d05f6b0"
     },
-    "candidate_count": 73
+    "candidate_count": 160
   },
-  "unknown_exit_retained": 3,
+  "unknown_exit_retained": 5,
   "exit_discovery_errors": {
-    "URLError": 3
+    "URLError": 5
   },
   "ip_reputation": {
     "provider": "IPsum (stamparm/ipsum)",
     "url": "https://raw.githubusercontent.com/stamparm/ipsum/master/ipsum.txt",
-    "published_at": 1796868006,
-    "fetched_at": 1796952666,
-    "sha256": "50cdc71d8c3598cab8be34c458538f7aef89bc48299357eb40263e5b3fa5e71a",
-    "feed_entries": 156292,
-    "evidence_source": "cache",
+    "published_at": 1797040804,
+    "fetched_at": 1797067779,
+    "sha256": "833f227e041f5dae4e19b30eebfd317c5ea6c956f898d87d60f9f19b34ff99ba",
+    "feed_entries": 154717,
+    "evidence_source": "download",
     "unlisted_coverage": "IPv4 only",
     "score_formula": "max(0, 100 - 20 * IPsum blacklist occurrence count)",
     "selection_priority": "exclude listed addresses; retain unknown coverage; no reputation score ranking; rank admitted nodes within countries by current HTTPS success rate, with upstream ties; no latency/jitter ranking",
     "meaning": "No listing in this feed is not a positive whitelist or proof of Gemini access.",
     "candidates": {
-      "not_listed": 22,
-      "unknown": 51
+      "unknown": 133,
+      "not_listed": 27
     },
     "selected": {
-      "unknown": 10,
-      "not_listed": 10
+      "unknown": 14,
+      "not_listed": 19
     },
     "servers": [
       {
         "tag": "Автовыбор",
-        "exit_ip": "2a03:6f00:a::2:c20b",
+        "exit_ip": null,
         "status": "unknown",
         "score": null,
         "blacklist_count": null,
-        "entry_reputation": [
-          {
-            "ip": "103.88.243.142",
-            "status": "not_listed",
-            "score": 100,
-            "blacklist_count": 0
-          }
-        ]
-      },
-      {
-        "tag": "pool-002",
-        "exit_ip": "217.60.94.247",
-        "status": "not_listed",
-        "score": 100,
-        "blacklist_count": 0,
         "entry_reputation": [
           {
             "ip": "217.60.94.247",
@@ -1795,14 +2707,29 @@
         ]
       },
       {
-        "tag": "pool-003",
-        "exit_ip": null,
-        "status": "unknown",
-        "score": null,
-        "blacklist_count": null,
+        "tag": "pool-002",
+        "exit_ip": "38.244.137.153",
+        "status": "not_listed",
+        "score": 100,
+        "blacklist_count": 0,
         "entry_reputation": [
           {
-            "ip": "193.233.88.134",
+            "ip": "201.24.125.191",
+            "status": "not_listed",
+            "score": 100,
+            "blacklist_count": 0
+          }
+        ]
+      },
+      {
+        "tag": "pool-003",
+        "exit_ip": "196.196.203.58",
+        "status": "not_listed",
+        "score": 100,
+        "blacklist_count": 0,
+        "entry_reputation": [
+          {
+            "ip": "196.196.203.58",
             "status": "not_listed",
             "score": 100,
             "blacklist_count": 0
@@ -1811,7 +2738,82 @@
       },
       {
         "tag": "pool-004",
-        "exit_ip": "2a14:a087:3:3d::2",
+        "exit_ip": "103.200.28.237",
+        "status": "not_listed",
+        "score": 100,
+        "blacklist_count": 0,
+        "entry_reputation": [
+          {
+            "ip": "103.200.28.8",
+            "status": "not_listed",
+            "score": 100,
+            "blacklist_count": 0
+          }
+        ]
+      },
+      {
+        "tag": "pool-005",
+        "exit_ip": "45.149.147.56",
+        "status": "not_listed",
+        "score": 100,
+        "blacklist_count": 0,
+        "entry_reputation": [
+          {
+            "ip": "83.141.68.215",
+            "status": "not_listed",
+            "score": 100,
+            "blacklist_count": 0
+          }
+        ]
+      },
+      {
+        "tag": "pool-006",
+        "exit_ip": null,
+        "status": "unknown",
+        "score": null,
+        "blacklist_count": null,
+        "entry_reputation": [
+          {
+            "ip": "161.104.106.131",
+            "status": "not_listed",
+            "score": 100,
+            "blacklist_count": 0
+          }
+        ]
+      },
+      {
+        "tag": "pool-007",
+        "exit_ip": "48.102.219.182",
+        "status": "not_listed",
+        "score": 100,
+        "blacklist_count": 0,
+        "entry_reputation": [
+          {
+            "ip": "48.102.219.181",
+            "status": "not_listed",
+            "score": 100,
+            "blacklist_count": 0
+          }
+        ]
+      },
+      {
+        "tag": "pool-008",
+        "exit_ip": "79.127.128.98",
+        "status": "not_listed",
+        "score": 100,
+        "blacklist_count": 0,
+        "entry_reputation": [
+          {
+            "ip": "212.87.190.1",
+            "status": "not_listed",
+            "score": 100,
+            "blacklist_count": 0
+          }
+        ]
+      },
+      {
+        "tag": "pool-009",
+        "exit_ip": "2a14:a087:3:11::2",
         "status": "unknown",
         "score": null,
         "blacklist_count": null,
@@ -1825,14 +2827,74 @@
         ]
       },
       {
-        "tag": "pool-005",
+        "tag": "pool-010",
+        "exit_ip": "2a14:a087:3:11::2",
+        "status": "unknown",
+        "score": null,
+        "blacklist_count": null,
+        "entry_reputation": [
+          {
+            "ip": "5.129.253.99",
+            "status": "not_listed",
+            "score": 100,
+            "blacklist_count": 0
+          }
+        ]
+      },
+      {
+        "tag": "pool-011",
+        "exit_ip": "31.59.74.222",
+        "status": "not_listed",
+        "score": 100,
+        "blacklist_count": 0,
+        "entry_reputation": [
+          {
+            "ip": "31.56.188.133",
+            "status": "not_listed",
+            "score": 100,
+            "blacklist_count": 0
+          }
+        ]
+      },
+      {
+        "tag": "pool-012",
+        "exit_ip": "2a12:5940:51cd::2",
+        "status": "unknown",
+        "score": null,
+        "blacklist_count": null,
+        "entry_reputation": [
+          {
+            "ip": "45.89.106.33",
+            "status": "not_listed",
+            "score": 100,
+            "blacklist_count": 0
+          }
+        ]
+      },
+      {
+        "tag": "pool-013",
+        "exit_ip": "5.145.176.92",
+        "status": "not_listed",
+        "score": 100,
+        "blacklist_count": 0,
+        "entry_reputation": [
+          {
+            "ip": "136.234.173.71",
+            "status": "not_listed",
+            "score": 100,
+            "blacklist_count": 0
+          }
+        ]
+      },
+      {
+        "tag": "pool-014",
         "exit_ip": null,
         "status": "unknown",
         "score": null,
         "blacklist_count": null,
         "entry_reputation": [
           {
-            "ip": "78.47.81.142",
+            "ip": "45.89.106.33",
             "status": "not_listed",
             "score": 100,
             "blacklist_count": 0
@@ -1840,14 +2902,14 @@
         ]
       },
       {
-        "tag": "pool-006",
-        "exit_ip": "178.212.35.198",
+        "tag": "pool-015",
+        "exit_ip": "38.121.43.102",
         "status": "not_listed",
         "score": 100,
         "blacklist_count": 0,
         "entry_reputation": [
           {
-            "ip": "178.212.35.198",
+            "ip": "38.121.43.102",
             "status": "not_listed",
             "score": 100,
             "blacklist_count": 0
@@ -1855,14 +2917,14 @@
         ]
       },
       {
-        "tag": "pool-007",
-        "exit_ip": "2a01:4f8:1c19:ab0e::1",
+        "tag": "pool-016",
+        "exit_ip": "2a14:a087:3:11::2",
         "status": "unknown",
         "score": null,
         "blacklist_count": null,
         "entry_reputation": [
           {
-            "ip": "94.130.148.115",
+            "ip": "129.101.109.102",
             "status": "not_listed",
             "score": 100,
             "blacklist_count": 0
@@ -1870,7 +2932,7 @@
         ]
       },
       {
-        "tag": "pool-008",
+        "tag": "pool-017",
         "exit_ip": "149.40.57.135",
         "status": "not_listed",
         "score": 100,
@@ -1885,157 +2947,29 @@
         ]
       },
       {
-        "tag": "pool-009",
-        "exit_ip": "69.10.52.92",
-        "status": "not_listed",
-        "score": 100,
-        "blacklist_count": 0,
-        "entry_reputation": [
-          {
-            "ip": "84.75.64.196",
-            "status": "not_listed",
-            "score": 100,
-            "blacklist_count": 0
-          }
-        ]
-      },
-      {
-        "tag": "pool-010",
-        "exit_ip": "2605:a140:2330:1411::1",
-        "status": "unknown",
-        "score": null,
-        "blacklist_count": null,
-        "entry_reputation": [
-          {
-            "ip": "207.244.243.12",
-            "status": "not_listed",
-            "score": 100,
-            "blacklist_count": 0
-          }
-        ]
-      },
-      {
-        "tag": "pool-011",
-        "exit_ip": null,
-        "status": "unknown",
-        "score": null,
-        "blacklist_count": null,
-        "entry_reputation": [
-          {
-            "ip": "8.6.112.0",
-            "status": "not_listed",
-            "score": 100,
-            "blacklist_count": 0
-          }
-        ]
-      },
-      {
-        "tag": "pool-012",
-        "exit_ip": "2a02:27ae:8000::739",
-        "status": "unknown",
-        "score": null,
-        "blacklist_count": null,
-        "entry_reputation": [
-          {
-            "ip": "82.118.16.187",
-            "status": "not_listed",
-            "score": 100,
-            "blacklist_count": 0
-          }
-        ]
-      },
-      {
-        "tag": "pool-013",
-        "exit_ip": "2a14:a087:3:3d::2",
-        "status": "unknown",
-        "score": null,
-        "blacklist_count": null,
-        "entry_reputation": [
-          {
-            "ip": "5.129.253.99",
-            "status": "not_listed",
-            "score": 100,
-            "blacklist_count": 0
-          }
-        ]
-      },
-      {
-        "tag": "pool-014",
-        "exit_ip": "204.152.198.135",
-        "status": "not_listed",
-        "score": 100,
-        "blacklist_count": 0,
-        "entry_reputation": [
-          {
-            "ip": "204.152.198.135",
-            "status": "not_listed",
-            "score": 100,
-            "blacklist_count": 0
-          }
-        ]
-      },
-      {
-        "tag": "pool-015",
-        "exit_ip": "2a14:c380:6b0:cb2d::1",
-        "status": "unknown",
-        "score": null,
-        "blacklist_count": null,
-        "entry_reputation": [
-          {
-            "ip": "194.113.106.211",
-            "status": "not_listed",
-            "score": 100,
-            "blacklist_count": 0
-          }
-        ]
-      },
-      {
-        "tag": "pool-016",
-        "exit_ip": "170.168.12.18",
-        "status": "not_listed",
-        "score": 100,
-        "blacklist_count": 0,
-        "entry_reputation": [
-          {
-            "ip": "170.168.12.18",
-            "status": "not_listed",
-            "score": 100,
-            "blacklist_count": 0
-          }
-        ]
-      },
-      {
-        "tag": "pool-017",
-        "exit_ip": "217.60.94.247",
-        "status": "not_listed",
-        "score": 100,
-        "blacklist_count": 0,
-        "entry_reputation": [
-          {
-            "ip": "217.60.94.247",
-            "status": "not_listed",
-            "score": 100,
-            "blacklist_count": 0
-          }
-        ]
-      },
-      {
         "tag": "pool-018",
-        "exit_ip": "64.188.67.160",
+        "exit_ip": "82.41.30.65",
         "status": "not_listed",
         "score": 100,
         "blacklist_count": 0,
-        "entry_reputation": []
+        "entry_reputation": [
+          {
+            "ip": "179.254.175.165",
+            "status": "not_listed",
+            "score": 100,
+            "blacklist_count": 0
+          }
+        ]
       },
       {
         "tag": "pool-019",
-        "exit_ip": "165.231.99.19",
+        "exit_ip": "72.56.87.186",
         "status": "not_listed",
         "score": 100,
         "blacklist_count": 0,
         "entry_reputation": [
           {
-            "ip": "165.231.104.218",
+            "ip": "147.45.157.234",
             "status": "not_listed",
             "score": 100,
             "blacklist_count": 0
@@ -2044,13 +2978,274 @@
       },
       {
         "tag": "pool-020",
-        "exit_ip": "80.66.65.29",
+        "exit_ip": "38.128.66.32",
         "status": "not_listed",
         "score": 100,
         "blacklist_count": 0,
         "entry_reputation": [
           {
-            "ip": "80.66.79.158",
+            "ip": "38.128.66.32",
+            "status": "not_listed",
+            "score": 100,
+            "blacklist_count": 0
+          }
+        ]
+      },
+      {
+        "tag": "pool-021",
+        "exit_ip": null,
+        "status": "unknown",
+        "score": null,
+        "blacklist_count": null,
+        "entry_reputation": [
+          {
+            "ip": "83.243.86.209",
+            "status": "not_listed",
+            "score": 100,
+            "blacklist_count": 0
+          }
+        ]
+      },
+      {
+        "tag": "pool-022",
+        "exit_ip": "201.24.203.142",
+        "status": "not_listed",
+        "score": 100,
+        "blacklist_count": 0,
+        "entry_reputation": [
+          {
+            "ip": "201.24.203.142",
+            "status": "not_listed",
+            "score": 100,
+            "blacklist_count": 0
+          }
+        ]
+      },
+      {
+        "tag": "pool-023",
+        "exit_ip": "2a14:a087:3:3d::2",
+        "status": "unknown",
+        "score": null,
+        "blacklist_count": null,
+        "entry_reputation": [
+          {
+            "ip": "72.56.238.135",
+            "status": "not_listed",
+            "score": 100,
+            "blacklist_count": 0
+          }
+        ]
+      },
+      {
+        "tag": "pool-024",
+        "exit_ip": "201.24.203.142",
+        "status": "not_listed",
+        "score": 100,
+        "blacklist_count": 0,
+        "entry_reputation": [
+          {
+            "ip": "201.24.203.142",
+            "status": "not_listed",
+            "score": 100,
+            "blacklist_count": 0
+          }
+        ]
+      },
+      {
+        "tag": "pool-025",
+        "exit_ip": "2a01:e5c0:435e::2",
+        "status": "unknown",
+        "score": null,
+        "blacklist_count": null,
+        "entry_reputation": [
+          {
+            "ip": "82.148.235.1",
+            "status": "not_listed",
+            "score": 100,
+            "blacklist_count": 0
+          }
+        ]
+      },
+      {
+        "tag": "pool-026",
+        "exit_ip": "2001:41d0:ab0b:0:f816:3eff:fe2c:6d01",
+        "status": "unknown",
+        "score": null,
+        "blacklist_count": null,
+        "entry_reputation": [
+          {
+            "ip": "2600:9000:27fb:6600:10:bdc7:8140:21",
+            "status": "unknown",
+            "score": null,
+            "blacklist_count": null
+          },
+          {
+            "ip": "2600:9000:27fb:7c00:10:bdc7:8140:21",
+            "status": "unknown",
+            "score": null,
+            "blacklist_count": null
+          },
+          {
+            "ip": "2600:9000:27fb:a000:10:bdc7:8140:21",
+            "status": "unknown",
+            "score": null,
+            "blacklist_count": null
+          },
+          {
+            "ip": "2600:9000:27fb:ae00:10:bdc7:8140:21",
+            "status": "unknown",
+            "score": null,
+            "blacklist_count": null
+          },
+          {
+            "ip": "2600:9000:27fb:b200:10:bdc7:8140:21",
+            "status": "unknown",
+            "score": null,
+            "blacklist_count": null
+          },
+          {
+            "ip": "2600:9000:27fb:dc00:10:bdc7:8140:21",
+            "status": "unknown",
+            "score": null,
+            "blacklist_count": null
+          },
+          {
+            "ip": "2600:9000:27fb:e00:10:bdc7:8140:21",
+            "status": "unknown",
+            "score": null,
+            "blacklist_count": null
+          },
+          {
+            "ip": "2600:9000:27fb:fa00:10:bdc7:8140:21",
+            "status": "unknown",
+            "score": null,
+            "blacklist_count": null
+          },
+          {
+            "ip": "3.168.32.126",
+            "status": "not_listed",
+            "score": 100,
+            "blacklist_count": 0
+          },
+          {
+            "ip": "3.168.32.150",
+            "status": "not_listed",
+            "score": 100,
+            "blacklist_count": 0
+          },
+          {
+            "ip": "3.168.32.191",
+            "status": "not_listed",
+            "score": 100,
+            "blacklist_count": 0
+          },
+          {
+            "ip": "3.168.32.44",
+            "status": "not_listed",
+            "score": 100,
+            "blacklist_count": 0
+          }
+        ]
+      },
+      {
+        "tag": "pool-027",
+        "exit_ip": "81.28.13.225",
+        "status": "not_listed",
+        "score": 100,
+        "blacklist_count": 0,
+        "entry_reputation": [
+          {
+            "ip": "46.8.255.24",
+            "status": "not_listed",
+            "score": 100,
+            "blacklist_count": 0
+          }
+        ]
+      },
+      {
+        "tag": "pool-028",
+        "exit_ip": "2a14:a087:3:3d::2",
+        "status": "unknown",
+        "score": null,
+        "blacklist_count": null,
+        "entry_reputation": [
+          {
+            "ip": "72.56.238.135",
+            "status": "not_listed",
+            "score": 100,
+            "blacklist_count": 0
+          }
+        ]
+      },
+      {
+        "tag": "pool-029",
+        "exit_ip": "81.28.13.225",
+        "status": "not_listed",
+        "score": 100,
+        "blacklist_count": 0,
+        "entry_reputation": [
+          {
+            "ip": "46.8.255.24",
+            "status": "not_listed",
+            "score": 100,
+            "blacklist_count": 0
+          }
+        ]
+      },
+      {
+        "tag": "pool-030",
+        "exit_ip": "93.114.98.122",
+        "status": "not_listed",
+        "score": 100,
+        "blacklist_count": 0,
+        "entry_reputation": [
+          {
+            "ip": "46.8.255.24",
+            "status": "not_listed",
+            "score": 100,
+            "blacklist_count": 0
+          }
+        ]
+      },
+      {
+        "tag": "pool-031",
+        "exit_ip": "2001:df1:7880:100::b83",
+        "status": "unknown",
+        "score": null,
+        "blacklist_count": null,
+        "entry_reputation": [
+          {
+            "ip": "38.207.178.28",
+            "status": "not_listed",
+            "score": 100,
+            "blacklist_count": 0
+          }
+        ]
+      },
+      {
+        "tag": "pool-032",
+        "exit_ip": null,
+        "status": "unknown",
+        "score": null,
+        "blacklist_count": null,
+        "entry_reputation": [
+          {
+            "ip": "83.243.86.215",
+            "status": "not_listed",
+            "score": 100,
+            "blacklist_count": 0
+          }
+        ]
+      },
+      {
+        "tag": "pool-033",
+        "exit_ip": "172.99.189.133",
+        "status": "not_listed",
+        "score": 100,
+        "blacklist_count": 0,
+        "entry_reputation": [
+          {
+            "ip": "172.99.189.133",
             "status": "not_listed",
             "score": 100,
             "blacklist_count": 0
@@ -2192,6 +3387,21 @@
               "match": "^proxy-8$",
               "regexp": true,
               "value": 2
+            },
+            {
+              "match": "^proxy-9$",
+              "regexp": true,
+              "value": 2
+            },
+            {
+              "match": "^proxy-10$",
+              "regexp": true,
+              "value": 2
+            },
+            {
+              "match": "^proxy-11$",
+              "regexp": true,
+              "value": 2
             }
           ]
         }
@@ -2206,12 +3416,12 @@
       "preserve each upstream XHTTP mode instead of forcing stream-up"
     ],
     "geodata_sha256": {
-      "geoip.dat": "ac3e7bb90566c300e97c7f24028636391726958ee0d566410d7db27310517f68",
-      "geosite.dat": "47af8437698219b249a615e2397a812b7845200a163a24ed866abd6fc264b155"
+      "geoip.dat": "51f2d65dc6427334235b09e1477963c087241d25f0c16bbf9da744d1f4b51013",
+      "geosite.dat": "593c8b7bc379ca8eebf068fb5b2abebe18a5e5e5283ab118e1a077e77d05f6b0"
     },
     "client_geodata_verified": false
   },
-  "config_utf8_bytes": 7134,
-  "config_utf16_bytes": 14246,
-  "subscription_utf8_bytes": 37159
+  "config_utf8_bytes": 10164,
+  "config_utf16_bytes": 20306,
+  "subscription_utf8_bytes": 55401
 }
